@@ -46,8 +46,7 @@
     "phpstan/phpstan-strict-rules": "^2.0",
     "phpstan/phpstan-symfony": "^2.0",
     "phpunit/phpunit": ">=11.0",
-    "rector/rector": "^2.1",
-    "roave/security-advisories": "dev-latest"
+    "rector/rector": "^2.1"
   },
   "suggest": {
     "msstc4symfony/tracing-bridge-profiling": "Puts operation spans into the W3C trace"
