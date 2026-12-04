@@ -11,7 +11,7 @@ Library code only.
 
 ## Common commands
 
-slo-bundle 1.0 is released: `COMPOSER=composer-ci.json composer install` resolves it from the vcs repo. For
+slo-bundle 1.0 is released: `COMPOSER=composer-ci.json composer install` resolves it from Packagist. For
 unreleased slo-bundle work use the git-ignored local profile `COMPOSER=composer-local.json composer install`
 (path repo `../monitor-bundle`).
 

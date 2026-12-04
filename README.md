@@ -18,15 +18,7 @@ exceptions implementing its `ExpectedFailureInterface` (or classified by its `Ac
 
 ## Installation
 
-The packages are not on Packagist yet, so register their GitHub repositories first (metrics-bundle needs
-sql-labeller):
-
 ```sh
-composer config repositories.msstc4symfony-slo vcs https://github.com/msstc4symfony/slo-bundle
-composer config repositories.msstc4symfony-metrics vcs https://github.com/msstc4symfony/metrics-bundle
-composer config repositories.msstc4symfony-sql-labeller vcs https://github.com/msstc4symfony/sql-labeller
-composer config repositories.msstc4symfony-profiling vcs https://github.com/msstc4symfony/profiling-bundle
-composer config repositories.msstc4symfony-slo-bridge-profiling vcs https://github.com/msstc4symfony/slo-bridge-profiling
 composer require msstc4symfony/slo-bridge-profiling
 ```
 
